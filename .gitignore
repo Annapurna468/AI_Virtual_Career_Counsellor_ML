@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained models
+models/
+*.pkl
+
+# VS Code settings
+.vscode/

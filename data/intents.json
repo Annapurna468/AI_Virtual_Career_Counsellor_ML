@@ -1,0 +1,37 @@
+{
+  "intents": [
+    {
+      "tag": "tech",
+      "patterns": [
+        "I like coding",
+        "I love programming",
+        "I enjoy computers",
+        "I want to work in IT",
+        "I like artificial intelligence",
+        "I am interested in software development"
+      ]
+    },
+    {
+      "tag": "arts",
+      "patterns": [
+        "I love drawing",
+        "I like creativity",
+        "I enjoy designing",
+        "I am interested in fashion",
+        "I like photography",
+        "I want to become a designer"
+      ]
+    },
+    {
+      "tag": "commerce",
+      "patterns": [
+        "I like business",
+        "I am interested in finance",
+        "I love accounting",
+        "I want to start a company",
+        "I enjoy marketing",
+        "I want to become CA"
+      ]
+    }
+  ]
+}
